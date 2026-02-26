@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="2d487115-7cb2-43a8-94af-6e62066b577d" name="haquefa@nandu.ims.uni-stuttgart.de:22 key">
+        <fileTransfer rootFolder="/home/users0/haquefa" accessType="SFTP" host="nandu.ims.uni-stuttgart.de" port="22" sshConfigId="a5874233-697e-469a-9d7a-d7e3c01a0a4c" sshConfig="haquefa@nandu.ims.uni-stuttgart.de:22 key" keyPair="true" />
+      </webServer>
+    </option>
+  </component>
+</project>
